@@ -72,12 +72,9 @@ A personal assistant combining local language models, voice interaction, compute
 - Voice interaction and multilingual support
 - Camera-based object detection and OCR features
 - Screen reading and selected PC automation workflows
-- Phone-to-PC interaction with an encrypted connection
+- Phone-to-PC interaction
 
 **Focus:** Python · Ollama · Computer Vision · OCR · Speech · Automation
-
-### In planning: AI CyberShield
-An AI/ML cybersecurity portfolio project. Scope, datasets and evaluation method will be documented as development progresses.
 
 ---
 
@@ -85,7 +82,7 @@ An AI/ML cybersecurity portfolio project. Scope, datasets and evaluation method 
 
 | Area | Skills |
 |---|---|
-| **Programming** | Python (developing) · MATLAB · Git and GitHub (foundational) |
+| **Programming** | Python · MATLAB · Git and GitHub |
 | **AI / ML** | Machine Learning fundamentals · Generative AI and LLM applications · Retrieval-Augmented Generation (RAG) · Prompting and AI agent workflows · Time-series forecasting and model evaluation (walk-forward validation) · Computer vision and OCR (project experience) |
 | **Libraries & tools** | NumPy, pandas, scikit-learn · Streamlit · Ollama · llama.cpp · Google Gemini API · Tavily · VS Code |
 
