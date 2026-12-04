@@ -23,11 +23,23 @@ I am an aspiring AI/ML Engineer interested in building useful, reliable AI-power
 - 🤖 Project work: **Nemesis**, a hybrid AI personal assistant
 - 🌱 Currently strengthening: Python, ML fundamentals, Git/GitHub, and LLM application development
 - 🎯 Career goal: AI/ML Engineer
-- 📍 Nagpur, Maharashtra, India
 
 ## Featured Projects
 
-### 1. AI Universal Student Assistant
+### 1. Industrial AI Load Management
+**Status: Built; tested on simulated and real data**
+
+15-minute-ahead load forecasting for an industrial plant, with peak alerts, a MATLAB dashboard and an honest walk-forward benchmark.
+
+- Compared a neural network with simple baselines and a hybrid model
+- Tested on simulated plant data and on real data from Portugal and Delhi
+- Found that a plain lookup table matches the network, and documented where the hybrid does not help on real data
+
+**Focus:** MATLAB · Python · Time-series forecasting
+
+**Repository:** [Industrial_AI_Load_Management](https://github.com/saurabhchandurkar2-boop/Industrial_AI_Load_Management)
+
+### 2. AI Universal Student Assistant
 **Status: In active development**
 
 A learning and knowledge assistant designed for students and lifelong learners.
@@ -40,9 +52,7 @@ A learning and knowledge assistant designed for students and lifelong learners.
 
 **Focus:** Python · Streamlit · LLMs · RAG · Gemini · Tavily
 
-> Repository: Add the URL after publishing this project.
-
-### 2. Nemesis — Hybrid AI Personal Agent
+### 3. Nemesis — Hybrid AI Personal Agent
 **Status: Built; ongoing improvements**
 
 A personal assistant combining local language models, voice interaction, computer vision, and desktop automation.
@@ -55,28 +65,23 @@ A personal assistant combining local language models, voice interaction, compute
 
 **Focus:** Python · Ollama · Computer Vision · OCR · Speech · Automation
 
-> Repository: Add the URL after publishing this project. Review the repository for secrets and personal data before making it public.
-
-### 3. AI CyberShield
+### 4. AI CyberShield
 **Status: Planned / early-stage project**
 
 An AI/ML cybersecurity portfolio project. The implementation scope, datasets, evaluation method, and security boundaries will be documented as development progresses.
 
 **Planned focus:** Python · Machine Learning · Security Analytics
 
-> Do not describe this as production-ready or completed until the implementation and evaluation are finished.
-
-### 4. Knowlio AI
+### 5. Knowlio AI
 **Status: Product concept / early planning**
 
 An AI-first product direction exploring useful AI tools and automation for learners, educators, and small businesses.
-
-> Add a public repository only when there is code or documentation ready to share.
 
 ## Skills & Tools
 
 **Programming**
 - Python (developing)
+- MATLAB
 - Git and GitHub (foundational)
 
 **AI / ML areas**
@@ -84,9 +89,11 @@ An AI-first product direction exploring useful AI tools and automation for learn
 - Generative AI and LLM applications
 - Retrieval-Augmented Generation (RAG)
 - Prompting and AI agent workflows
+- Time-series forecasting and model evaluation (walk-forward validation)
 - Computer vision and OCR (project experience)
 
 **Tools used in projects**
+- NumPy, pandas, scikit-learn
 - Streamlit
 - Ollama
 - llama.cpp
@@ -122,6 +129,7 @@ I am open to **AI/ML internships, fresher opportunities, and collaborative proje
 ### Technologies & Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
