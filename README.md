@@ -72,11 +72,6 @@ An AI/ML cybersecurity portfolio project. The implementation scope, datasets, ev
 
 **Planned focus:** Python · Machine Learning · Security Analytics
 
-### 5. Knowlio AI
-**Status: Product concept / early planning**
-
-An AI-first product direction exploring useful AI tools and automation for learners, educators, and small businesses.
-
 ## Skills & Tools
 
 **Programming**
